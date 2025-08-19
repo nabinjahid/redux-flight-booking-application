@@ -46,16 +46,16 @@ Users can select destinations, journey dates, number of guests, and travel class
 ---
 
 ## ⚡ How to Run the Project
-# Clone the repo
-git clone <your-repo-url>
+### Clone the repo
+git clone <https://github.com/nabinjahid/redux-flight-booking-application>
 
-# Go into project folder
+### Go into project folder
 cd <project-folder>
 
-# Install dependencies
+### Install dependencies
 npm install
 
-# Start development server
+### Start development server
 npm start
 
 
